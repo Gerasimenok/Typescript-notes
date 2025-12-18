@@ -1,0 +1,13 @@
+{
+  "name": "typescript-notes",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "start": "node dist/01-advantages-disadvantages.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
